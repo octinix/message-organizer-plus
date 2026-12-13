@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Only this folder is backed up; databases and DataStore (per-phone state) are left out. -->
+    <include domain="file" path="userstate/" />
+</full-backup-content>

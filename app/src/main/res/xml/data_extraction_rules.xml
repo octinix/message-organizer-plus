@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Only this folder is backed up; databases and DataStore (per-phone state) are left out. -->
+        <include domain="file" path="userstate/" />
+    </cloud-backup>
+    <device-transfer>
+        <!-- Only this folder is backed up; databases and DataStore (per-phone state) are left out. -->
+        <include domain="file" path="userstate/" />
+    </device-transfer>
+</data-extraction-rules>

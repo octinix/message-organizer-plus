@@ -1,0 +1,35 @@
+# Local tool config
+CLAUDE.md
+AGENTS.md
+.claude/
+.cursor/
+.mcp.json
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Android / Gradle
+.gradle/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Signing and secrets
+*.jks
+*.keystore
+keystore.properties
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+.kotlin/
+
+# Internal notes
+docs/

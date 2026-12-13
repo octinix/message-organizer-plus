@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="txn_credit">#5BD27A</color>
+    <color name="txn_debit">#FF7A6E</color>
+    <color name="notif_action">#8AD6C0</color>
+    <color name="fastag_low">#FFB74D</color>
+</resources>

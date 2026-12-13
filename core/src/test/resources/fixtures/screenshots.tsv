@@ -1,0 +1,39 @@
+# address<TAB>body<TAB>expectedTab<TAB>expectedKey. Invented bodies.
+AD-IDFCFB-S	Rs 5000.00 debited from A/c XX9343 on 10-12-26 to VPA shop@upi. UPI Ref 634512345678.	TRANSACTIONS	IDFCFB
+AX-IDFCFB-S	Rs 1200.00 credited to A/c XXXXXXX9343 on 11-12-26. Bal Rs 8,400.00	TRANSACTIONS	IDFCFB
+CP-IDFCFB-S	Your OTP for IDFC FIRST Bank login is 482913. Do not share it with anyone.	TRANSACTIONS	IDFCFB
+VM-IDFCFB-S	Payment of Rs 2,300 received in A/c XXXXX889343 on 09-12-26.	TRANSACTIONS	IDFCFB
+AD-IDFCFB-T	Rs 75.00 spent on Card XX4412 at SWEETS on 08-12-26.	TRANSACTIONS	IDFCFB
+AX-IDFCFB-T	Your IDFC FIRST Bank statement for Nov 2026 is ready.	TRANSACTIONS	IDFCFB
+AX-FEDBNK-S	Rs 640.00 debited from your Federal Bank A/c XX2201 on 07-12-26.	TRANSACTIONS	FEDBNK
+VK-FEDSCP-S	Rs 1,499.00 spent on your Scapia Federal card XX7788 at STREAMCO on 06-12-26.	TRANSACTIONS	FEDSCP
+JD-GSTIND-G	GSTR-3B for Nov 2026 has been filed. ARN AA1234567890123.	TRANSACTIONS	GSTIND
+VM-AIRTEL-S	Your Airtel bill is generated. Amount Rs 599 due on 20-12-26.	TRANSACTIONS	AIRTEL
+AX-AIRTEL-P	Unlimited 5G data offer! Recharge now at https://airtel.example/r and get 20% off.	PROMOTIONS	AIRTEL
+AX-IRCTCi-S	Unable to get a train ticket? Please visit https://www.irctctourism.com to book packages	PROMOTIONS	IRCTCI
+AX-IRCTCi-S	PNR 4512345678, Train 12004, Dt 15-12-26, CC, Chart prepared.	TRANSACTIONS	IRCTCI
+VM-IRSMSa-S	PNR 6712345678 Train 12951 Dt 20-12-26 is confirmed. Booking confirmed.	TRANSACTIONS	IRSMSA
+AD-UPPCLT-S	Electricity bill of Rs 1,240 for conn 1234567890 is due on 20-12-2026.	TRANSACTIONS	UPPCLT
+JX-BLUDRT-S	Your shipment AWB 81234567890 is out for delivery today.	TRANSACTIONS	BLUDRT
+VM-DTDCRD-T	Your parcel has been dispatched. Tracking no D12345678.	TRANSACTIONS	DTDCRD
+AD-CIBILP-S	Your CIBIL score has been updated. Check your report in the app.	TRANSACTIONS	CIBILP
+AX-CIBILP-P	Get your free credit report and special offers. Visit https://cibil.example now	PROMOTIONS	CIBILP
+AD-PNBHFL-S	Dear customer, EMI of Rs 18,500 is due on 05-01-27. Please keep funds in A/c.	TRANSACTIONS	PNBHFL
+VM-ICICIT-S	Rs 3,000.00 debited from A/c XX5521 on 10-12-26. Info: ATM WDL.	TRANSACTIONS	ICICIT
+VM-PYTMPS-S	Your OTP is 482913. Get 10% cashback, shop now at https://p.example/x	TRANSACTIONS	PYTMPS
+AD-LZYPAY-S	Payment of Rs 899 successful. Thank you for using LazyPay.	TRANSACTIONS	LZYPAY
+JX-SBYONO-S	Beneficiary RAHUL K has been added to your SBI YONO account on 10-12-26. If not done by you, call 1800 1234.	TRANSACTIONS	SBYONO
+AD-SBICRD-S	Rs 2,450.00 spent on SBI Card XX0099 at FUELCO on 09-12-26.	TRANSACTIONS	SBICRD
+AD-TRAIND-G	Please register your preferences with TRAI to stop unwanted calls.	TRANSACTIONS	TRAIND
+VM-BSNLUE-S	Your BSNL plan will expire on 18-12-26. Recharge to continue services.	TRANSACTIONS	BSNLUE
+AD-ARWINF-S	Your OTP for ARW portal login is 774411. Valid for 10 mins.	TRANSACTIONS	ARWINF
+VM-CDSLTX-S	CDSL: Transaction statement for Nov 2026 is available for your demat account.	TRANSACTIONS	CDSLTX
+AD-URWLCM-P	Welcome back! Flat 30% off on all orders. Shop now at https://urbanwear.example/s	PROMOTIONS	URWLCM
+BG-BIKBRY-P	Flat 20% off on all sweets this week, order now	PROMOTIONS	BIKBRY
+AD-BIKBRY-P	Your OTP is 553201. Valid 5 mins.	TRANSACTIONS	BIKBRY
+AD-LINKIO	Your broadband plan expires on 25-12-26. Pay Rs 799 to renew at https://linkio.example/pay	TRANSACTIONS	LINKIO
+AD-HDFCBK	Get a pre-approved personal loan upto Rs 5 lakh. Apply now at https://hdfc.example/pl	PROMOTIONS	HDFCBK
+AD-HDFCBK	Rs 250.00 debited from A/c XX1111 on 10-12-26.	TRANSACTIONS	HDFCBK
+57575022	123456 is your Amazon OTP. Do not share it.	TRANSACTIONS	57575022
++919876543210	Reached home, call me	PERSONAL	9876543210
+09876543210	Dinner at 8? Rs 500 each is fine	PERSONAL	9876543210
