@@ -100,7 +100,6 @@ Planned, in no fixed order:
 - Play Store release.
 - MMS: receiving and viewing pictures first, then sending and group chats.
 - Repeating scheduled messages.
-- Live train status and parcel tracking from PNR and courier texts.
 - Material You colours taken from your wallpaper.
 - Fonts per theme.
 - Editing and merging finance accounts.
